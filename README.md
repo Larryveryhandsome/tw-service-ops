@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="派人服務的營運中樞：誰去、去哪、做完沒，一頁看完" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-17695a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Operations hub for appointment-based service businesses: booking, dispatch and settlement.</sub></p>
+<!-- 門面結束 -->
+
 # tw-service-ops｜店家營運中樞（商家通用版）
 
 [![tests](https://github.com/Larryveryhandsome/tw-service-ops/actions/workflows/test.yml/badge.svg)](https://github.com/Larryveryhandsome/tw-service-ops/actions/workflows/test.yml)
@@ -7,6 +15,14 @@
 到府維修、美容美髮、家教課程、搬家、汽機車保養、工作室……只要是「客人約時間、店家派人」的生意都適用。
 
 > 這是一套從實際營運系統抽出來、去掉行業與品牌的**示範版原始碼**。下載後一行指令就能在自己電腦上跑起來試玩，資料全部是虛構的，預設不會連到 LINE、金流或任何外部服務。
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 這解決什麼問題
 
